@@ -2,9 +2,9 @@
 ``` csharp
 namespace Typify.Test
 {
-	using Typify.NET;
+    using Typify.NET;
 
-	// mark type to "Typify" using TypifyAttribute
+    // mark type to "Typify" using TypifyAttribute
     [Typify(typeof(Entity))]
     public class EntityConsumer
     {
